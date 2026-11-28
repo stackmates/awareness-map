@@ -1,0 +1,7 @@
+[
+  {
+    "field": "Amount",
+    "recordId": "ledger-csv:c020f1caf050:ledger.csv:14",
+    "rule": "amount-format"
+  }
+]

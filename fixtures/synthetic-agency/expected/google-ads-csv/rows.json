@@ -1,0 +1,658 @@
+[
+  {
+    "pointer": "Campaign report.csv:10",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:10",
+    "row": {
+      "amount_cents": 153588,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 9,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 1,
+      "day": "2026-02-07",
+      "impressions": 258,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:11",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:11",
+    "row": {
+      "amount_cents": 187156,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 104,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 8,
+      "day": "2026-02-08",
+      "impressions": 3880,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:12",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:12",
+    "row": {
+      "amount_cents": 6468,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 125,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 5,
+      "day": "2026-02-09",
+      "impressions": 8328,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:13",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:13",
+    "row": {
+      "amount_cents": 62627,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 40,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 5,
+      "day": "2026-02-10",
+      "impressions": 1634,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:14",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:14",
+    "row": {
+      "amount_cents": 46642,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 4,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 0,
+      "day": "2026-02-11",
+      "impressions": 520,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:15",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:15",
+    "row": {
+      "amount_cents": 90715,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 63,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 2,
+      "day": "2026-02-12",
+      "impressions": 1657,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:16",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:16",
+    "row": {
+      "amount_cents": 239918,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 7,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 0,
+      "day": "2026-02-13",
+      "impressions": 212,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:17",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:17",
+    "row": {
+      "amount_cents": 195618,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 87,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 2,
+      "day": "2026-02-14",
+      "impressions": 2619,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:18",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:18",
+    "row": {
+      "amount_cents": 220534,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 76,
+      "client_name": "Moana Bay Dental",
+      "conversions": 9,
+      "day": "2026-02-01",
+      "impressions": 6645,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:19",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:19",
+    "row": {
+      "amount_cents": 210067,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 18,
+      "client_name": "Moana Bay Dental",
+      "conversions": 0,
+      "day": "2026-02-02",
+      "impressions": 890,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:20",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:20",
+    "row": {
+      "amount_cents": 166203,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 46,
+      "client_name": "Moana Bay Dental",
+      "conversions": 4,
+      "day": "2026-02-03",
+      "impressions": 2403,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:21",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:21",
+    "row": {
+      "amount_cents": 95698,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 122,
+      "client_name": "Moana Bay Dental",
+      "conversions": 4,
+      "day": "2026-02-04",
+      "impressions": 4202,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:22",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:22",
+    "row": {
+      "amount_cents": 154320,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 25,
+      "client_name": "Moana Bay Dental",
+      "conversions": 1,
+      "day": "2026-02-05",
+      "impressions": 1137,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:23",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:23",
+    "row": {
+      "amount_cents": 95410,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 26,
+      "client_name": "Moana Bay Dental",
+      "conversions": 3,
+      "day": "2026-02-06",
+      "impressions": 8497,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:24",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:24",
+    "row": {
+      "amount_cents": 58286,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 259,
+      "client_name": "Moana Bay Dental",
+      "conversions": 17,
+      "day": "2026-02-07",
+      "impressions": 6547,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:25",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:25",
+    "row": {
+      "amount_cents": 68843,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 9,
+      "client_name": "Moana Bay Dental",
+      "conversions": 0,
+      "day": "2026-02-08",
+      "impressions": 390,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:27",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:27",
+    "row": {
+      "amount_cents": 227732,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 119,
+      "client_name": "Moana Bay Dental",
+      "conversions": 0,
+      "day": "2026-02-10",
+      "impressions": 5064,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:28",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:28",
+    "row": {
+      "amount_cents": 184006,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 157,
+      "client_name": "Moana Bay Dental",
+      "conversions": 9,
+      "day": "2026-02-11",
+      "impressions": 5453,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:29",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:29",
+    "row": {
+      "amount_cents": 218774,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 3,
+      "client_name": "Moana Bay Dental",
+      "conversions": 1,
+      "day": "2026-02-12",
+      "impressions": 259,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:30",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:30",
+    "row": {
+      "amount_cents": 142917,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 136,
+      "client_name": "Moana Bay Dental",
+      "conversions": 1,
+      "day": "2026-02-13",
+      "impressions": 3556,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:31",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:31",
+    "row": {
+      "amount_cents": 184043,
+      "campaign_key": "google:46568393611",
+      "campaign_name": "Moana Bay Dental | Search - Implants",
+      "clicks": 150,
+      "client_name": "Moana Bay Dental",
+      "conversions": 17,
+      "day": "2026-02-14",
+      "impressions": 4179,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:32",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:32",
+    "row": {
+      "amount_cents": 207255,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 148,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 4,
+      "day": "2026-02-01",
+      "impressions": 8200,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:33",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:33",
+    "row": {
+      "amount_cents": 82475,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 117,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 6,
+      "day": "2026-02-02",
+      "impressions": 3228,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:34",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:34",
+    "row": {
+      "amount_cents": 115545,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 103,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 1,
+      "day": "2026-02-03",
+      "impressions": 2803,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:35",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:35",
+    "row": {
+      "amount_cents": 21802,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 230,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 8,
+      "day": "2026-02-04",
+      "impressions": 6027,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:36",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:36",
+    "row": {
+      "amount_cents": 62186,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 60,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 5,
+      "day": "2026-02-05",
+      "impressions": 7969,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:37",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:37",
+    "row": {
+      "amount_cents": 170411,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 187,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 5,
+      "day": "2026-02-06",
+      "impressions": 4882,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:38",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:38",
+    "row": {
+      "amount_cents": 26139,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 8,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 1,
+      "day": "2026-02-07",
+      "impressions": 402,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:39",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:39",
+    "row": {
+      "amount_cents": 68495,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 23,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 0,
+      "day": "2026-02-08",
+      "impressions": 1650,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:4",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:4",
+    "row": {
+      "amount_cents": 70343,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 202,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 5,
+      "day": "2026-02-01",
+      "impressions": 5419,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:40",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:40",
+    "row": {
+      "amount_cents": 208502,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 44,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 4,
+      "day": "2026-02-09",
+      "impressions": 1530,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:41",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:41",
+    "row": {
+      "amount_cents": 209499,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 64,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 3,
+      "day": "2026-02-10",
+      "impressions": 7870,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:42",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:42",
+    "row": {
+      "amount_cents": 27083,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 279,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 7,
+      "day": "2026-02-11",
+      "impressions": 7498,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:43",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:43",
+    "row": {
+      "amount_cents": 175996,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 6,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 0,
+      "day": "2026-02-12",
+      "impressions": 7218,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:44",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:44",
+    "row": {
+      "amount_cents": 151680,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 57,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 6,
+      "day": "2026-02-13",
+      "impressions": 1540,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:45",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:45",
+    "row": {
+      "amount_cents": 191488,
+      "campaign_key": "google:97836409217",
+      "campaign_name": "Tuatara Tool Hire | Search, Hire",
+      "clicks": 61,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 1,
+      "day": "2026-02-14",
+      "impressions": 5901,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:5",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:5",
+    "row": {
+      "amount_cents": 85270,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 55,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 5,
+      "day": "2026-02-02",
+      "impressions": 1588,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:6",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:6",
+    "row": {
+      "amount_cents": 14556,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 22,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 2,
+      "day": "2026-02-03",
+      "impressions": 2654,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:7",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:7",
+    "row": {
+      "amount_cents": 155138,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 150,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 13,
+      "day": "2026-02-04",
+      "impressions": 4085,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:8",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:8",
+    "row": {
+      "amount_cents": 244288,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 151,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 9,
+      "day": "2026-02-05",
+      "impressions": 6238,
+      "platform": "google"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "Campaign report.csv:9",
+    "recordId": "google-ads-csv:1118a69addb4:Campaign report.csv:9",
+    "row": {
+      "amount_cents": 14620,
+      "campaign_key": "google:43299767576",
+      "campaign_name": "Kauri Ridge Bakery | Search - Brand",
+      "clicks": 9,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 1,
+      "day": "2026-02-06",
+      "impressions": 2809,
+      "platform": "google"
+    },
+    "table": "spend"
+  }
+]

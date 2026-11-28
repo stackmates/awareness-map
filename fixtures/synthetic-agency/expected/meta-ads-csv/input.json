@@ -1,0 +1,11 @@
+{
+  "files": [
+    {
+      "bytes": 4624,
+      "name": "meta-ads-export.csv",
+      "sha256": "b5a497cc056951eab3966f9127a580b4cf9273be8ee9af00e76a70336cd65e2d"
+    }
+  ],
+  "inputDigest": "a417b7a6bb4324df36915c1682a387145b08ba16da2bf4a63c77e0739f23b2a1",
+  "source": "meta-ads-csv"
+}

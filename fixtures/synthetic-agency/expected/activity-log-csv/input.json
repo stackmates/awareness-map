@@ -1,0 +1,11 @@
+{
+  "files": [
+    {
+      "bytes": 3205,
+      "name": "task-activity.csv",
+      "sha256": "22adcba811a92cc428a0bc0c7f7012c459e39d14af8adf0aa939d1e4eb61dfb0"
+    }
+  ],
+  "inputDigest": "f1a69d11ca9aba5a025730642c2a0ca29204d56bad1216b479907efe3f2ab6af",
+  "source": "activity-log-csv"
+}

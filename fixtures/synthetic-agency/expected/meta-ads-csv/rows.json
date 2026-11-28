@@ -1,0 +1,898 @@
+[
+  {
+    "pointer": "meta-ads-export.csv:10",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:10",
+    "row": {
+      "amount_cents": 4634,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 9,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 1,
+      "day": "2026-02-09",
+      "impressions": 1618,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:11",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:11",
+    "row": {
+      "amount_cents": 2704,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 197,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 25,
+      "day": "2026-02-10",
+      "impressions": 11454,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:12",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:12",
+    "row": {
+      "amount_cents": 10874,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 150,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 12,
+      "day": "2026-02-11",
+      "impressions": 9463,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:13",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:13",
+    "row": {
+      "amount_cents": 3727,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 10,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 0,
+      "day": "2026-02-12",
+      "impressions": 1333,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:14",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:14",
+    "row": {
+      "amount_cents": 7309,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 33,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 5,
+      "day": "2026-02-13",
+      "impressions": 1360,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:15",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:15",
+    "row": {
+      "amount_cents": 13431,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 16,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 1,
+      "day": "2026-02-14",
+      "impressions": 1367,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:16",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:16",
+    "row": {
+      "amount_cents": 11524,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 169,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 7,
+      "day": "2026-02-01",
+      "impressions": 7139,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:17",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:17",
+    "row": {
+      "amount_cents": 9619,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 112,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 5,
+      "day": "2026-02-02",
+      "impressions": 5766,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:18",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:18",
+    "row": {
+      "amount_cents": 10313,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 57,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 0,
+      "day": "2026-02-03",
+      "impressions": 5192,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:19",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:19",
+    "row": {
+      "amount_cents": 8184,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 117,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 18,
+      "day": "2026-02-04",
+      "impressions": 9891,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:2",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:2",
+    "row": {
+      "amount_cents": 15151,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 8,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 0,
+      "day": "2026-02-01",
+      "impressions": 1542,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:20",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:20",
+    "row": {
+      "amount_cents": 5333,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 37,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 1,
+      "day": "2026-02-05",
+      "impressions": 6891,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:21",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:21",
+    "row": {
+      "amount_cents": 7058,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 132,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 12,
+      "day": "2026-02-06",
+      "impressions": 5311,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:22",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:22",
+    "row": {
+      "amount_cents": 17247,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 16,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 1,
+      "day": "2026-02-07",
+      "impressions": 7790,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:23",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:23",
+    "row": {
+      "amount_cents": 10331,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 81,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 12,
+      "day": "2026-02-08",
+      "impressions": 4874,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:24",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:24",
+    "row": {
+      "amount_cents": 10869,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 190,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 25,
+      "day": "2026-02-09",
+      "impressions": 11199,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:25",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:25",
+    "row": {
+      "amount_cents": 17125,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 145,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 11,
+      "day": "2026-02-10",
+      "impressions": 6123,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:26",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:26",
+    "row": {
+      "amount_cents": 5476,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 35,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 0,
+      "day": "2026-02-11",
+      "impressions": 4491,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:27",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:27",
+    "row": {
+      "amount_cents": 13239,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 26,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 4,
+      "day": "2026-02-12",
+      "impressions": 1630,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:28",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:28",
+    "row": {
+      "amount_cents": 13333,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 47,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 6,
+      "day": "2026-02-13",
+      "impressions": 2751,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:29",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:29",
+    "row": {
+      "amount_cents": 5981,
+      "campaign_key": "meta:120267107962094039",
+      "campaign_name": "Tuatara Tool Hire | Trade Days",
+      "clicks": 44,
+      "client_name": "Tuatara Tool Hire",
+      "conversions": 7,
+      "day": "2026-02-14",
+      "impressions": 9151,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:3",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:3",
+    "row": {
+      "amount_cents": 10714,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 38,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 4,
+      "day": "2026-02-02",
+      "impressions": 6435,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:30",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:30",
+    "row": {
+      "amount_cents": 3397,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 79,
+      "client_name": "Moana Bay Dental",
+      "conversions": 5,
+      "day": "2026-02-01",
+      "impressions": 4224,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:31",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:31",
+    "row": {
+      "amount_cents": 3609,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 229,
+      "client_name": "Moana Bay Dental",
+      "conversions": 16,
+      "day": "2026-02-02",
+      "impressions": 10958,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:32",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:32",
+    "row": {
+      "amount_cents": 10566,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 98,
+      "client_name": "Moana Bay Dental",
+      "conversions": 11,
+      "day": "2026-02-03",
+      "impressions": 4199,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:33",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:33",
+    "row": {
+      "amount_cents": 3811,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 121,
+      "client_name": "Moana Bay Dental",
+      "conversions": 8,
+      "day": "2026-02-04",
+      "impressions": 8063,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:34",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:34",
+    "row": {
+      "amount_cents": 11052,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 19,
+      "client_name": "Moana Bay Dental",
+      "conversions": 0,
+      "day": "2026-02-05",
+      "impressions": 7773,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:35",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:35",
+    "row": {
+      "amount_cents": 1747,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 30,
+      "client_name": "Moana Bay Dental",
+      "conversions": 1,
+      "day": "2026-02-06",
+      "impressions": 9105,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:36",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:36",
+    "row": {
+      "amount_cents": 4821,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 108,
+      "client_name": "Moana Bay Dental",
+      "conversions": 4,
+      "day": "2026-02-07",
+      "impressions": 5419,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:37",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:37",
+    "row": {
+      "amount_cents": 10411,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 12,
+      "client_name": "Moana Bay Dental",
+      "conversions": 0,
+      "day": "2026-02-08",
+      "impressions": 1191,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:38",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:38",
+    "row": {
+      "amount_cents": 8589,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 71,
+      "client_name": "Moana Bay Dental",
+      "conversions": 2,
+      "day": "2026-02-09",
+      "impressions": 3364,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:39",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:39",
+    "row": {
+      "amount_cents": 10571,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 127,
+      "client_name": "Moana Bay Dental",
+      "conversions": 1,
+      "day": "2026-02-10",
+      "impressions": 6294,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:4",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:4",
+    "row": {
+      "amount_cents": 9608,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 93,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 7,
+      "day": "2026-02-03",
+      "impressions": 4170,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:40",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:40",
+    "row": {
+      "amount_cents": 11097,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 16,
+      "client_name": "Moana Bay Dental",
+      "conversions": 2,
+      "day": "2026-02-11",
+      "impressions": 885,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:41",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:41",
+    "row": {
+      "amount_cents": 7439,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 8,
+      "client_name": "Moana Bay Dental",
+      "conversions": 1,
+      "day": "2026-02-12",
+      "impressions": 1383,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:42",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:42",
+    "row": {
+      "amount_cents": 17461,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 65,
+      "client_name": "Moana Bay Dental",
+      "conversions": 4,
+      "day": "2026-02-13",
+      "impressions": 5324,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:43",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:43",
+    "row": {
+      "amount_cents": 10459,
+      "campaign_key": "meta:120250671088115979",
+      "campaign_name": "Moana Bay Dental | New Patients",
+      "clicks": 15,
+      "client_name": "Moana Bay Dental",
+      "conversions": 0,
+      "day": "2026-02-14",
+      "impressions": 1658,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:44",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:44",
+    "row": {
+      "amount_cents": 7522,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 74,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 1,
+      "day": "2026-02-01",
+      "impressions": 10247,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:45",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:45",
+    "row": {
+      "amount_cents": 11291,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 64,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 1,
+      "day": "2026-02-02",
+      "impressions": 5553,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:46",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:46",
+    "row": {
+      "amount_cents": 13736,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 18,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 2,
+      "day": "2026-02-03",
+      "impressions": 9534,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:47",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:47",
+    "row": {
+      "amount_cents": 8227,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 156,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 7,
+      "day": "2026-02-04",
+      "impressions": 7735,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:48",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:48",
+    "row": {
+      "amount_cents": 12833,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 149,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 21,
+      "day": "2026-02-05",
+      "impressions": 10878,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:49",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:49",
+    "row": {
+      "amount_cents": 7707,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 218,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 14,
+      "day": "2026-02-06",
+      "impressions": 9736,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:5",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:5",
+    "row": {
+      "amount_cents": 5311,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 5,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 1,
+      "day": "2026-02-04",
+      "impressions": 2450,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:50",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:50",
+    "row": {
+      "amount_cents": 15206,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 5,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 1,
+      "day": "2026-02-07",
+      "impressions": 7775,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:51",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:51",
+    "row": {
+      "amount_cents": 14291,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 50,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 1,
+      "day": "2026-02-08",
+      "impressions": 6058,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:52",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:52",
+    "row": {
+      "amount_cents": 3696,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 11,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 0,
+      "day": "2026-02-09",
+      "impressions": 4541,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:53",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:53",
+    "row": {
+      "amount_cents": 14177,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 54,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 1,
+      "day": "2026-02-10",
+      "impressions": 4958,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:54",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:54",
+    "row": {
+      "amount_cents": 16423,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 155,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 19,
+      "day": "2026-02-11",
+      "impressions": 9406,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:55",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:55",
+    "row": {
+      "amount_cents": 15648,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 30,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 0,
+      "day": "2026-02-12",
+      "impressions": 7580,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:56",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:56",
+    "row": {
+      "amount_cents": 5063,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 213,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 9,
+      "day": "2026-02-13",
+      "impressions": 8553,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:57",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:57",
+    "row": {
+      "amount_cents": 3759,
+      "campaign_key": "meta:120256618658361032",
+      "campaign_name": "Pōhutukawa Lane Florist | Valentines",
+      "clicks": 14,
+      "client_name": "Pōhutukawa Lane Florist",
+      "conversions": 1,
+      "day": "2026-02-14",
+      "impressions": 1659,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:6",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:6",
+    "row": {
+      "amount_cents": 13082,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 97,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 1,
+      "day": "2026-02-05",
+      "impressions": 6483,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:7",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:7",
+    "row": {
+      "amount_cents": 13476,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 72,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 4,
+      "day": "2026-02-06",
+      "impressions": 3488,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:8",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:8",
+    "row": {
+      "amount_cents": 15825,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 241,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 18,
+      "day": "2026-02-07",
+      "impressions": 11092,
+      "platform": "meta"
+    },
+    "table": "spend"
+  },
+  {
+    "pointer": "meta-ads-export.csv:9",
+    "recordId": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:9",
+    "row": {
+      "amount_cents": 10334,
+      "campaign_key": "meta:120251681913024317",
+      "campaign_name": "Kauri Ridge Bakery | Summer Loaves",
+      "clicks": 118,
+      "client_name": "Kauri Ridge Bakery",
+      "conversions": 4,
+      "day": "2026-02-08",
+      "impressions": 5810,
+      "platform": "meta"
+    },
+    "table": "spend"
+  }
+]

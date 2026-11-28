@@ -1,0 +1,11 @@
+{
+  "files": [
+    {
+      "bytes": 10174,
+      "name": "Media plan 2026.xlsx",
+      "sha256": "4e47f0e98682519c4c9977c162f44f3aaa70809a78b7351bfe3cff4eb5cbaaab"
+    }
+  ],
+  "inputDigest": "c0e75c3ae0e28784ecb283a2a2df3584ae49af026f8d3930f7bf8d6e580e8944",
+  "source": "media-plan-xlsx"
+}

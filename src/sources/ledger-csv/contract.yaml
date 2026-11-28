@@ -1,0 +1,44 @@
+# Generated from the Zod schema in adapter.ts by `npm run contracts`. Do not edit by hand.
+apiVersion: v3.0.2
+kind: DataContract
+id: awareness-map/ledger-csv
+name: ledger-csv
+version: "1.0.0"
+status: active
+description:
+  purpose: "Accounting / commission ledger export (CSV)"
+  usage: "Prepared batches of this source are validated against the adapter's Zod schema; failing records are quarantined with a reason."
+schema:
+  - name: invoice_line
+    physicalType: table
+    logicalType: object
+    description: "Prepared invoice_line rows written by ledger-csv@1.0.0; unknown fields are rejected."
+    properties:
+      - name: client_name
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          minLength: 1
+      - name: kind
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          enum:
+            - commission
+            - retainer
+      - name: issued_on
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+      - name: paid_on
+        logicalType: string
+        required: false
+        nullable: true
+        logicalTypeOptions:
+          pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+      - name: amount_cents
+        logicalType: integer
+        required: true
+        logicalTypeOptions:
+          minimum: 0

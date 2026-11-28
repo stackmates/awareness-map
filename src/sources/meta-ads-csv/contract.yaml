@@ -1,0 +1,62 @@
+# Generated from the Zod schema in adapter.ts by `npm run contracts`. Do not edit by hand.
+apiVersion: v3.0.2
+kind: DataContract
+id: awareness-map/meta-ads-csv
+name: meta-ads-csv
+version: "1.0.0"
+status: active
+description:
+  purpose: "Meta Ads Manager daily campaign export (CSV)"
+  usage: "Prepared batches of this source are validated against the adapter's Zod schema; failing records are quarantined with a reason."
+schema:
+  - name: spend
+    physicalType: table
+    logicalType: object
+    description: "Prepared spend rows written by meta-ads-csv@1.0.0; unknown fields are rejected."
+    properties:
+      - name: campaign_key
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          pattern: "^meta:\\d+$"
+      - name: platform
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          enum:
+            - meta
+      - name: campaign_name
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          minLength: 1
+      - name: client_name
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          minLength: 1
+      - name: day
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+      - name: amount_cents
+        logicalType: integer
+        required: true
+        logicalTypeOptions:
+          minimum: 0
+      - name: impressions
+        logicalType: integer
+        required: true
+        logicalTypeOptions:
+          minimum: 0
+      - name: clicks
+        logicalType: integer
+        required: true
+        logicalTypeOptions:
+          minimum: 0
+      - name: conversions
+        logicalType: number
+        required: true
+        logicalTypeOptions:
+          minimum: 0
