@@ -1,0 +1,7 @@
+node_modules/
+dist/
+cases/
+*.duckdb
+*.duckdb.wal
+*.tmp-*
+.DS_Store

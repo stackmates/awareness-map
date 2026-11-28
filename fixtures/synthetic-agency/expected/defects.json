@@ -1,0 +1,48 @@
+{
+  "defects": [
+    {
+      "campaignKeys": [
+        "meta:120250671088115979",
+        "meta:120256618658361032"
+      ],
+      "checkedIn": "later slice (plan vs actual); slice 1 loads both",
+      "defect": "campaign ids absent from the media plan",
+      "source": "meta-ads-csv"
+    },
+    {
+      "defect": "totals row",
+      "handling": "dropped by rule totals-row",
+      "source": "google-ads-csv"
+    },
+    {
+      "defect": "one row in USD",
+      "handling": "quarantined by rule currency-nzd",
+      "source": "google-ads-csv"
+    },
+    {
+      "defect": "one client spelled two ways across sheets",
+      "handling": "separate clients, listed as unmatched, until aliases.yaml maps them",
+      "source": "media-plan-xlsx",
+      "spellings": [
+        "Kauri Ridge Bakery",
+        "Kauri Ridge Bakery Ltd."
+      ]
+    },
+    {
+      "defect": "one line duplicated exactly",
+      "handling": "kept once, second listed in duplicates",
+      "source": "ledger-csv"
+    },
+    {
+      "defect": "one amount TBC",
+      "handling": "quarantined by rule amount-format",
+      "source": "ledger-csv"
+    },
+    {
+      "defect": "one client name written in Unicode NFD",
+      "handling": "stored as NFC",
+      "source": "ledger-csv"
+    }
+  ],
+  "seed": 20261127
+}

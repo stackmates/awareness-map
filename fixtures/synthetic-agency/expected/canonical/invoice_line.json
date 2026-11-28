@@ -1,0 +1,101 @@
+[
+  {
+    "amount_cents": 225000,
+    "client_key": "pōhutukawa lane florist",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:10",
+    "issued_on": "2026-02-01",
+    "kind": "retainer",
+    "paid_on": "2026-02-26",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:10"
+  },
+  {
+    "amount_cents": 19181,
+    "client_key": "kauri ridge bakery",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:11",
+    "issued_on": "2026-02-15",
+    "kind": "commission",
+    "paid_on": null,
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:11"
+  },
+  {
+    "amount_cents": 61909,
+    "client_key": "tuatara tool hire",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:12",
+    "issued_on": "2026-02-15",
+    "kind": "commission",
+    "paid_on": null,
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:12"
+  },
+  {
+    "amount_cents": 59527,
+    "client_key": "moana bay dental",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:13",
+    "issued_on": "2026-02-15",
+    "kind": "commission",
+    "paid_on": null,
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:13"
+  },
+  {
+    "amount_cents": 312500,
+    "client_key": "kauri ridge bakery",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:2",
+    "issued_on": "2026-01-01",
+    "kind": "retainer",
+    "paid_on": "2026-01-18",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:2"
+  },
+  {
+    "amount_cents": 187500,
+    "client_key": "tuatara tool hire",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:3",
+    "issued_on": "2026-01-01",
+    "kind": "retainer",
+    "paid_on": "2026-01-26",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:3"
+  },
+  {
+    "amount_cents": 275000,
+    "client_key": "moana bay dental",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:4",
+    "issued_on": "2026-01-01",
+    "kind": "retainer",
+    "paid_on": "2026-01-27",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:4"
+  },
+  {
+    "amount_cents": 212500,
+    "client_key": "pōhutukawa lane florist",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:5",
+    "issued_on": "2026-01-01",
+    "kind": "retainer",
+    "paid_on": "2026-01-11",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:5"
+  },
+  {
+    "amount_cents": 362500,
+    "client_key": "kauri ridge bakery",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:6",
+    "issued_on": "2026-02-01",
+    "kind": "retainer",
+    "paid_on": "2026-02-16",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:6"
+  },
+  {
+    "amount_cents": 187500,
+    "client_key": "tuatara tool hire",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:7",
+    "issued_on": "2026-02-01",
+    "kind": "retainer",
+    "paid_on": "2026-02-10",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:7"
+  },
+  {
+    "amount_cents": 312500,
+    "client_key": "moana bay dental",
+    "invoice_line_id": "ledger-csv:c020f1caf050:ledger.csv:9",
+    "issued_on": "2026-02-01",
+    "kind": "retainer",
+    "paid_on": null,
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:9"
+  }
+]

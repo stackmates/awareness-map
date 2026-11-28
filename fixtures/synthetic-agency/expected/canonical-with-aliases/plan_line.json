@@ -1,0 +1,65 @@
+[
+  {
+    "budget_cents": 562550,
+    "channel": "Meta",
+    "client_key": "kauri ridge bakery",
+    "flight_end": "2026-05-31",
+    "flight_start": "2026-04-01",
+    "plan_line_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Kauri Ridge Bakery Q2!6",
+    "source_record_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Kauri Ridge Bakery Q2!6"
+  },
+  {
+    "budget_cents": 582500,
+    "channel": "Meta",
+    "client_key": "kauri ridge bakery",
+    "flight_end": "2026-02-28",
+    "flight_start": "2026-02-01",
+    "plan_line_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Kauri Ridge Bakery!6",
+    "source_record_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Kauri Ridge Bakery!6"
+  },
+  {
+    "budget_cents": 135000,
+    "channel": "Google Search",
+    "client_key": "kauri ridge bakery",
+    "flight_end": "2026-03-31",
+    "flight_start": "2026-02-01",
+    "plan_line_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Kauri Ridge Bakery!7",
+    "source_record_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Kauri Ridge Bakery!7"
+  },
+  {
+    "budget_cents": 382500,
+    "channel": "Google Search",
+    "client_key": "moana bay dental",
+    "flight_end": "2026-04-30",
+    "flight_start": "2026-02-01",
+    "plan_line_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Moana Bay Dental!6",
+    "source_record_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Moana Bay Dental!6"
+  },
+  {
+    "budget_cents": 320000,
+    "channel": "Print",
+    "client_key": "pōhutukawa lane florist",
+    "flight_end": "2026-02-14",
+    "flight_start": "2026-02-07",
+    "plan_line_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Pōhutukawa Lane Florist!6",
+    "source_record_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Pōhutukawa Lane Florist!6"
+  },
+  {
+    "budget_cents": 195000,
+    "channel": "Meta",
+    "client_key": "tuatara tool hire",
+    "flight_end": "2026-02-24",
+    "flight_start": "2026-02-03",
+    "plan_line_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Tuatara Tool Hire!6",
+    "source_record_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Tuatara Tool Hire!6"
+  },
+  {
+    "budget_cents": 817500,
+    "channel": "Google Search",
+    "client_key": "tuatara tool hire",
+    "flight_end": "2026-02-28",
+    "flight_start": "2026-02-01",
+    "plan_line_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Tuatara Tool Hire!7",
+    "source_record_id": "media-plan-xlsx:c0e75c3ae0e2:Media plan 2026.xlsx#Tuatara Tool Hire!7"
+  }
+]

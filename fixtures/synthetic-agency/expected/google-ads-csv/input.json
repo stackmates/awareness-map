@@ -1,0 +1,11 @@
+{
+  "files": [
+    {
+      "bytes": 3855,
+      "name": "Campaign report.csv",
+      "sha256": "db128963f2604f409f3efd67effc6a426ecfd7b2ca11456c7e796f47b824240b"
+    }
+  ],
+  "inputDigest": "1118a69addb4baa9a2e49cec3285127c92fab21382abe20232f09d6f1fcc7ab8",
+  "source": "google-ads-csv"
+}

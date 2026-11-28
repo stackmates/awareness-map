@@ -1,0 +1,51 @@
+[
+  {
+    "campaign_key": "google:43299767576",
+    "client_key": "kauri ridge bakery",
+    "name": "Kauri Ridge Bakery | Search - Brand",
+    "platform": "google",
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:10"
+  },
+  {
+    "campaign_key": "google:46568393611",
+    "client_key": "moana bay dental",
+    "name": "Moana Bay Dental | Search - Implants",
+    "platform": "google",
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:18"
+  },
+  {
+    "campaign_key": "google:97836409217",
+    "client_key": "tuatara tool hire",
+    "name": "Tuatara Tool Hire | Search, Hire",
+    "platform": "google",
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:32"
+  },
+  {
+    "campaign_key": "meta:120250671088115979",
+    "client_key": "moana bay dental",
+    "name": "Moana Bay Dental | New Patients",
+    "platform": "meta",
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:30"
+  },
+  {
+    "campaign_key": "meta:120251681913024317",
+    "client_key": "kauri ridge bakery",
+    "name": "Kauri Ridge Bakery | Summer Loaves",
+    "platform": "meta",
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:10"
+  },
+  {
+    "campaign_key": "meta:120256618658361032",
+    "client_key": "pōhutukawa lane florist",
+    "name": "Pōhutukawa Lane Florist | Valentines",
+    "platform": "meta",
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:44"
+  },
+  {
+    "campaign_key": "meta:120267107962094039",
+    "client_key": "tuatara tool hire",
+    "name": "Tuatara Tool Hire | Trade Days",
+    "platform": "meta",
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:16"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "files": [
+    {
+      "bytes": 763,
+      "name": "ledger.csv",
+      "sha256": "075d1f40ca51998042fdcd83ee093f5d55a07479e3ff2377eb55679ea56ddd9c"
+    }
+  ],
+  "inputDigest": "c020f1caf050c7f1e618c5696198b9db7331f0bc05e6bc2bcfed30e6c9242c80",
+  "source": "ledger-csv"
+}

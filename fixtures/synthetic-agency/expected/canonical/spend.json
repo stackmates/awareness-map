@@ -1,0 +1,875 @@
+[
+  {
+    "amount_cents": 70343,
+    "campaign_key": "google:43299767576",
+    "clicks": 202,
+    "conversions": 5,
+    "day": "2026-02-01",
+    "impressions": 5419,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:4"
+  },
+  {
+    "amount_cents": 85270,
+    "campaign_key": "google:43299767576",
+    "clicks": 55,
+    "conversions": 5,
+    "day": "2026-02-02",
+    "impressions": 1588,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:5"
+  },
+  {
+    "amount_cents": 14556,
+    "campaign_key": "google:43299767576",
+    "clicks": 22,
+    "conversions": 2,
+    "day": "2026-02-03",
+    "impressions": 2654,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:6"
+  },
+  {
+    "amount_cents": 155138,
+    "campaign_key": "google:43299767576",
+    "clicks": 150,
+    "conversions": 13,
+    "day": "2026-02-04",
+    "impressions": 4085,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:7"
+  },
+  {
+    "amount_cents": 244288,
+    "campaign_key": "google:43299767576",
+    "clicks": 151,
+    "conversions": 9,
+    "day": "2026-02-05",
+    "impressions": 6238,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:8"
+  },
+  {
+    "amount_cents": 14620,
+    "campaign_key": "google:43299767576",
+    "clicks": 9,
+    "conversions": 1,
+    "day": "2026-02-06",
+    "impressions": 2809,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:9"
+  },
+  {
+    "amount_cents": 153588,
+    "campaign_key": "google:43299767576",
+    "clicks": 9,
+    "conversions": 1,
+    "day": "2026-02-07",
+    "impressions": 258,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:10"
+  },
+  {
+    "amount_cents": 187156,
+    "campaign_key": "google:43299767576",
+    "clicks": 104,
+    "conversions": 8,
+    "day": "2026-02-08",
+    "impressions": 3880,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:11"
+  },
+  {
+    "amount_cents": 6468,
+    "campaign_key": "google:43299767576",
+    "clicks": 125,
+    "conversions": 5,
+    "day": "2026-02-09",
+    "impressions": 8328,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:12"
+  },
+  {
+    "amount_cents": 62627,
+    "campaign_key": "google:43299767576",
+    "clicks": 40,
+    "conversions": 5,
+    "day": "2026-02-10",
+    "impressions": 1634,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:13"
+  },
+  {
+    "amount_cents": 46642,
+    "campaign_key": "google:43299767576",
+    "clicks": 4,
+    "conversions": 0,
+    "day": "2026-02-11",
+    "impressions": 520,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:14"
+  },
+  {
+    "amount_cents": 90715,
+    "campaign_key": "google:43299767576",
+    "clicks": 63,
+    "conversions": 2,
+    "day": "2026-02-12",
+    "impressions": 1657,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:15"
+  },
+  {
+    "amount_cents": 239918,
+    "campaign_key": "google:43299767576",
+    "clicks": 7,
+    "conversions": 0,
+    "day": "2026-02-13",
+    "impressions": 212,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:16"
+  },
+  {
+    "amount_cents": 195618,
+    "campaign_key": "google:43299767576",
+    "clicks": 87,
+    "conversions": 2,
+    "day": "2026-02-14",
+    "impressions": 2619,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:17"
+  },
+  {
+    "amount_cents": 220534,
+    "campaign_key": "google:46568393611",
+    "clicks": 76,
+    "conversions": 9,
+    "day": "2026-02-01",
+    "impressions": 6645,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:18"
+  },
+  {
+    "amount_cents": 210067,
+    "campaign_key": "google:46568393611",
+    "clicks": 18,
+    "conversions": 0,
+    "day": "2026-02-02",
+    "impressions": 890,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:19"
+  },
+  {
+    "amount_cents": 166203,
+    "campaign_key": "google:46568393611",
+    "clicks": 46,
+    "conversions": 4,
+    "day": "2026-02-03",
+    "impressions": 2403,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:20"
+  },
+  {
+    "amount_cents": 95698,
+    "campaign_key": "google:46568393611",
+    "clicks": 122,
+    "conversions": 4,
+    "day": "2026-02-04",
+    "impressions": 4202,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:21"
+  },
+  {
+    "amount_cents": 154320,
+    "campaign_key": "google:46568393611",
+    "clicks": 25,
+    "conversions": 1,
+    "day": "2026-02-05",
+    "impressions": 1137,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:22"
+  },
+  {
+    "amount_cents": 95410,
+    "campaign_key": "google:46568393611",
+    "clicks": 26,
+    "conversions": 3,
+    "day": "2026-02-06",
+    "impressions": 8497,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:23"
+  },
+  {
+    "amount_cents": 58286,
+    "campaign_key": "google:46568393611",
+    "clicks": 259,
+    "conversions": 17,
+    "day": "2026-02-07",
+    "impressions": 6547,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:24"
+  },
+  {
+    "amount_cents": 68843,
+    "campaign_key": "google:46568393611",
+    "clicks": 9,
+    "conversions": 0,
+    "day": "2026-02-08",
+    "impressions": 390,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:25"
+  },
+  {
+    "amount_cents": 227732,
+    "campaign_key": "google:46568393611",
+    "clicks": 119,
+    "conversions": 0,
+    "day": "2026-02-10",
+    "impressions": 5064,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:27"
+  },
+  {
+    "amount_cents": 184006,
+    "campaign_key": "google:46568393611",
+    "clicks": 157,
+    "conversions": 9,
+    "day": "2026-02-11",
+    "impressions": 5453,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:28"
+  },
+  {
+    "amount_cents": 218774,
+    "campaign_key": "google:46568393611",
+    "clicks": 3,
+    "conversions": 1,
+    "day": "2026-02-12",
+    "impressions": 259,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:29"
+  },
+  {
+    "amount_cents": 142917,
+    "campaign_key": "google:46568393611",
+    "clicks": 136,
+    "conversions": 1,
+    "day": "2026-02-13",
+    "impressions": 3556,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:30"
+  },
+  {
+    "amount_cents": 184043,
+    "campaign_key": "google:46568393611",
+    "clicks": 150,
+    "conversions": 17,
+    "day": "2026-02-14",
+    "impressions": 4179,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:31"
+  },
+  {
+    "amount_cents": 207255,
+    "campaign_key": "google:97836409217",
+    "clicks": 148,
+    "conversions": 4,
+    "day": "2026-02-01",
+    "impressions": 8200,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:32"
+  },
+  {
+    "amount_cents": 82475,
+    "campaign_key": "google:97836409217",
+    "clicks": 117,
+    "conversions": 6,
+    "day": "2026-02-02",
+    "impressions": 3228,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:33"
+  },
+  {
+    "amount_cents": 115545,
+    "campaign_key": "google:97836409217",
+    "clicks": 103,
+    "conversions": 1,
+    "day": "2026-02-03",
+    "impressions": 2803,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:34"
+  },
+  {
+    "amount_cents": 21802,
+    "campaign_key": "google:97836409217",
+    "clicks": 230,
+    "conversions": 8,
+    "day": "2026-02-04",
+    "impressions": 6027,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:35"
+  },
+  {
+    "amount_cents": 62186,
+    "campaign_key": "google:97836409217",
+    "clicks": 60,
+    "conversions": 5,
+    "day": "2026-02-05",
+    "impressions": 7969,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:36"
+  },
+  {
+    "amount_cents": 170411,
+    "campaign_key": "google:97836409217",
+    "clicks": 187,
+    "conversions": 5,
+    "day": "2026-02-06",
+    "impressions": 4882,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:37"
+  },
+  {
+    "amount_cents": 26139,
+    "campaign_key": "google:97836409217",
+    "clicks": 8,
+    "conversions": 1,
+    "day": "2026-02-07",
+    "impressions": 402,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:38"
+  },
+  {
+    "amount_cents": 68495,
+    "campaign_key": "google:97836409217",
+    "clicks": 23,
+    "conversions": 0,
+    "day": "2026-02-08",
+    "impressions": 1650,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:39"
+  },
+  {
+    "amount_cents": 208502,
+    "campaign_key": "google:97836409217",
+    "clicks": 44,
+    "conversions": 4,
+    "day": "2026-02-09",
+    "impressions": 1530,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:40"
+  },
+  {
+    "amount_cents": 209499,
+    "campaign_key": "google:97836409217",
+    "clicks": 64,
+    "conversions": 3,
+    "day": "2026-02-10",
+    "impressions": 7870,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:41"
+  },
+  {
+    "amount_cents": 27083,
+    "campaign_key": "google:97836409217",
+    "clicks": 279,
+    "conversions": 7,
+    "day": "2026-02-11",
+    "impressions": 7498,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:42"
+  },
+  {
+    "amount_cents": 175996,
+    "campaign_key": "google:97836409217",
+    "clicks": 6,
+    "conversions": 0,
+    "day": "2026-02-12",
+    "impressions": 7218,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:43"
+  },
+  {
+    "amount_cents": 151680,
+    "campaign_key": "google:97836409217",
+    "clicks": 57,
+    "conversions": 6,
+    "day": "2026-02-13",
+    "impressions": 1540,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:44"
+  },
+  {
+    "amount_cents": 191488,
+    "campaign_key": "google:97836409217",
+    "clicks": 61,
+    "conversions": 1,
+    "day": "2026-02-14",
+    "impressions": 5901,
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:45"
+  },
+  {
+    "amount_cents": 3397,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 79,
+    "conversions": 5,
+    "day": "2026-02-01",
+    "impressions": 4224,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:30"
+  },
+  {
+    "amount_cents": 3609,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 229,
+    "conversions": 16,
+    "day": "2026-02-02",
+    "impressions": 10958,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:31"
+  },
+  {
+    "amount_cents": 10566,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 98,
+    "conversions": 11,
+    "day": "2026-02-03",
+    "impressions": 4199,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:32"
+  },
+  {
+    "amount_cents": 3811,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 121,
+    "conversions": 8,
+    "day": "2026-02-04",
+    "impressions": 8063,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:33"
+  },
+  {
+    "amount_cents": 11052,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 19,
+    "conversions": 0,
+    "day": "2026-02-05",
+    "impressions": 7773,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:34"
+  },
+  {
+    "amount_cents": 1747,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 30,
+    "conversions": 1,
+    "day": "2026-02-06",
+    "impressions": 9105,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:35"
+  },
+  {
+    "amount_cents": 4821,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 108,
+    "conversions": 4,
+    "day": "2026-02-07",
+    "impressions": 5419,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:36"
+  },
+  {
+    "amount_cents": 10411,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 12,
+    "conversions": 0,
+    "day": "2026-02-08",
+    "impressions": 1191,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:37"
+  },
+  {
+    "amount_cents": 8589,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 71,
+    "conversions": 2,
+    "day": "2026-02-09",
+    "impressions": 3364,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:38"
+  },
+  {
+    "amount_cents": 10571,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 127,
+    "conversions": 1,
+    "day": "2026-02-10",
+    "impressions": 6294,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:39"
+  },
+  {
+    "amount_cents": 11097,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 16,
+    "conversions": 2,
+    "day": "2026-02-11",
+    "impressions": 885,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:40"
+  },
+  {
+    "amount_cents": 7439,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 8,
+    "conversions": 1,
+    "day": "2026-02-12",
+    "impressions": 1383,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:41"
+  },
+  {
+    "amount_cents": 17461,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 65,
+    "conversions": 4,
+    "day": "2026-02-13",
+    "impressions": 5324,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:42"
+  },
+  {
+    "amount_cents": 10459,
+    "campaign_key": "meta:120250671088115979",
+    "clicks": 15,
+    "conversions": 0,
+    "day": "2026-02-14",
+    "impressions": 1658,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:43"
+  },
+  {
+    "amount_cents": 15151,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 8,
+    "conversions": 0,
+    "day": "2026-02-01",
+    "impressions": 1542,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:2"
+  },
+  {
+    "amount_cents": 10714,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 38,
+    "conversions": 4,
+    "day": "2026-02-02",
+    "impressions": 6435,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:3"
+  },
+  {
+    "amount_cents": 9608,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 93,
+    "conversions": 7,
+    "day": "2026-02-03",
+    "impressions": 4170,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:4"
+  },
+  {
+    "amount_cents": 5311,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 5,
+    "conversions": 1,
+    "day": "2026-02-04",
+    "impressions": 2450,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:5"
+  },
+  {
+    "amount_cents": 13082,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 97,
+    "conversions": 1,
+    "day": "2026-02-05",
+    "impressions": 6483,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:6"
+  },
+  {
+    "amount_cents": 13476,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 72,
+    "conversions": 4,
+    "day": "2026-02-06",
+    "impressions": 3488,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:7"
+  },
+  {
+    "amount_cents": 15825,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 241,
+    "conversions": 18,
+    "day": "2026-02-07",
+    "impressions": 11092,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:8"
+  },
+  {
+    "amount_cents": 10334,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 118,
+    "conversions": 4,
+    "day": "2026-02-08",
+    "impressions": 5810,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:9"
+  },
+  {
+    "amount_cents": 4634,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 9,
+    "conversions": 1,
+    "day": "2026-02-09",
+    "impressions": 1618,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:10"
+  },
+  {
+    "amount_cents": 2704,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 197,
+    "conversions": 25,
+    "day": "2026-02-10",
+    "impressions": 11454,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:11"
+  },
+  {
+    "amount_cents": 10874,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 150,
+    "conversions": 12,
+    "day": "2026-02-11",
+    "impressions": 9463,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:12"
+  },
+  {
+    "amount_cents": 3727,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 10,
+    "conversions": 0,
+    "day": "2026-02-12",
+    "impressions": 1333,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:13"
+  },
+  {
+    "amount_cents": 7309,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 33,
+    "conversions": 5,
+    "day": "2026-02-13",
+    "impressions": 1360,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:14"
+  },
+  {
+    "amount_cents": 13431,
+    "campaign_key": "meta:120251681913024317",
+    "clicks": 16,
+    "conversions": 1,
+    "day": "2026-02-14",
+    "impressions": 1367,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:15"
+  },
+  {
+    "amount_cents": 7522,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 74,
+    "conversions": 1,
+    "day": "2026-02-01",
+    "impressions": 10247,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:44"
+  },
+  {
+    "amount_cents": 11291,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 64,
+    "conversions": 1,
+    "day": "2026-02-02",
+    "impressions": 5553,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:45"
+  },
+  {
+    "amount_cents": 13736,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 18,
+    "conversions": 2,
+    "day": "2026-02-03",
+    "impressions": 9534,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:46"
+  },
+  {
+    "amount_cents": 8227,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 156,
+    "conversions": 7,
+    "day": "2026-02-04",
+    "impressions": 7735,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:47"
+  },
+  {
+    "amount_cents": 12833,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 149,
+    "conversions": 21,
+    "day": "2026-02-05",
+    "impressions": 10878,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:48"
+  },
+  {
+    "amount_cents": 7707,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 218,
+    "conversions": 14,
+    "day": "2026-02-06",
+    "impressions": 9736,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:49"
+  },
+  {
+    "amount_cents": 15206,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 5,
+    "conversions": 1,
+    "day": "2026-02-07",
+    "impressions": 7775,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:50"
+  },
+  {
+    "amount_cents": 14291,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 50,
+    "conversions": 1,
+    "day": "2026-02-08",
+    "impressions": 6058,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:51"
+  },
+  {
+    "amount_cents": 3696,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 11,
+    "conversions": 0,
+    "day": "2026-02-09",
+    "impressions": 4541,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:52"
+  },
+  {
+    "amount_cents": 14177,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 54,
+    "conversions": 1,
+    "day": "2026-02-10",
+    "impressions": 4958,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:53"
+  },
+  {
+    "amount_cents": 16423,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 155,
+    "conversions": 19,
+    "day": "2026-02-11",
+    "impressions": 9406,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:54"
+  },
+  {
+    "amount_cents": 15648,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 30,
+    "conversions": 0,
+    "day": "2026-02-12",
+    "impressions": 7580,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:55"
+  },
+  {
+    "amount_cents": 5063,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 213,
+    "conversions": 9,
+    "day": "2026-02-13",
+    "impressions": 8553,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:56"
+  },
+  {
+    "amount_cents": 3759,
+    "campaign_key": "meta:120256618658361032",
+    "clicks": 14,
+    "conversions": 1,
+    "day": "2026-02-14",
+    "impressions": 1659,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:57"
+  },
+  {
+    "amount_cents": 11524,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 169,
+    "conversions": 7,
+    "day": "2026-02-01",
+    "impressions": 7139,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:16"
+  },
+  {
+    "amount_cents": 9619,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 112,
+    "conversions": 5,
+    "day": "2026-02-02",
+    "impressions": 5766,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:17"
+  },
+  {
+    "amount_cents": 10313,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 57,
+    "conversions": 0,
+    "day": "2026-02-03",
+    "impressions": 5192,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:18"
+  },
+  {
+    "amount_cents": 8184,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 117,
+    "conversions": 18,
+    "day": "2026-02-04",
+    "impressions": 9891,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:19"
+  },
+  {
+    "amount_cents": 5333,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 37,
+    "conversions": 1,
+    "day": "2026-02-05",
+    "impressions": 6891,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:20"
+  },
+  {
+    "amount_cents": 7058,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 132,
+    "conversions": 12,
+    "day": "2026-02-06",
+    "impressions": 5311,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:21"
+  },
+  {
+    "amount_cents": 17247,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 16,
+    "conversions": 1,
+    "day": "2026-02-07",
+    "impressions": 7790,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:22"
+  },
+  {
+    "amount_cents": 10331,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 81,
+    "conversions": 12,
+    "day": "2026-02-08",
+    "impressions": 4874,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:23"
+  },
+  {
+    "amount_cents": 10869,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 190,
+    "conversions": 25,
+    "day": "2026-02-09",
+    "impressions": 11199,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:24"
+  },
+  {
+    "amount_cents": 17125,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 145,
+    "conversions": 11,
+    "day": "2026-02-10",
+    "impressions": 6123,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:25"
+  },
+  {
+    "amount_cents": 5476,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 35,
+    "conversions": 0,
+    "day": "2026-02-11",
+    "impressions": 4491,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:26"
+  },
+  {
+    "amount_cents": 13239,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 26,
+    "conversions": 4,
+    "day": "2026-02-12",
+    "impressions": 1630,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:27"
+  },
+  {
+    "amount_cents": 13333,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 47,
+    "conversions": 6,
+    "day": "2026-02-13",
+    "impressions": 2751,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:28"
+  },
+  {
+    "amount_cents": 5981,
+    "campaign_key": "meta:120267107962094039",
+    "clicks": 44,
+    "conversions": 7,
+    "day": "2026-02-14",
+    "impressions": 9151,
+    "source_record_id": "meta-ads-csv:a417b7a6bb43:meta-ads-export.csv:29"
+  }
+]

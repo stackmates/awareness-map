@@ -1,0 +1,41 @@
+# Generated from the Zod schema in adapter.ts by `npm run contracts`. Do not edit by hand.
+apiVersion: v3.0.2
+kind: DataContract
+id: awareness-map/media-plan-xlsx
+name: media-plan-xlsx
+version: "1.0.0"
+status: active
+description:
+  purpose: "Agency media-plan workbook, one sheet per client (XLSX)"
+  usage: "Prepared batches of this source are validated against the adapter's Zod schema; failing records are quarantined with a reason."
+schema:
+  - name: plan_line
+    physicalType: table
+    logicalType: object
+    description: "Prepared plan_line rows written by media-plan-xlsx@1.0.0; unknown fields are rejected."
+    properties:
+      - name: client_name
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          minLength: 1
+      - name: channel
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          minLength: 1
+      - name: flight_start
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+      - name: flight_end
+        logicalType: string
+        required: true
+        logicalTypeOptions:
+          pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+      - name: budget_cents
+        logicalType: integer
+        required: true
+        logicalTypeOptions:
+          minimum: 0

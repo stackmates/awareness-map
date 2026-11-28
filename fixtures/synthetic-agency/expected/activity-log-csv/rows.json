@@ -1,0 +1,464 @@
+[
+  {
+    "pointer": "task-activity.csv:10",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:10",
+    "row": {
+      "activity": "Brief: Received",
+      "at": "2026-01-21T19:53:00Z",
+      "case_id": "Kauri Ridge Bakery | Search - Brand",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:11",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:11",
+    "row": {
+      "activity": "Creative: In progress",
+      "at": "2026-01-21T22:08:00Z",
+      "case_id": "Kauri Ridge Bakery | Summer Loaves",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:12",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:12",
+    "row": {
+      "activity": "Brief: Approved",
+      "at": "2026-01-22T19:19:00Z",
+      "case_id": "Pōhutukawa Lane Florist | Valentines",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:13",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:13",
+    "row": {
+      "activity": "Creative: In progress",
+      "at": "2026-01-22T20:43:00Z",
+      "case_id": "Moana Bay Dental | New Patients",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:14",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:14",
+    "row": {
+      "activity": "Brief: Received",
+      "at": "2026-01-22T21:27:00Z",
+      "case_id": "Tuatara Tool Hire | Search, Hire",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:15",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:15",
+    "row": {
+      "activity": "Brief: Approved",
+      "at": "2026-01-22T21:45:00Z",
+      "case_id": "Tuatara Tool Hire | Trade Days",
+      "resource": "Mere T."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:16",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:16",
+    "row": {
+      "activity": "Brief: Approved",
+      "at": "2026-01-22T22:26:00Z",
+      "case_id": "Kauri Ridge Bakery | Search - Brand",
+      "resource": "Mere T."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:17",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:17",
+    "row": {
+      "activity": "Creative: In progress",
+      "at": "2026-01-23T20:55:00Z",
+      "case_id": "Pōhutukawa Lane Florist | Valentines",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:18",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:18",
+    "row": {
+      "activity": "Creative: In progress",
+      "at": "2026-01-23T21:11:00Z",
+      "case_id": "Moana Bay Dental | Search - Implants",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:19",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:19",
+    "row": {
+      "activity": "Creative: In review",
+      "at": "2026-01-23T21:40:00Z",
+      "case_id": "Moana Bay Dental | New Patients",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:2",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:2",
+    "row": {
+      "activity": "Brief: Received",
+      "at": "2026-01-19T19:16:00Z",
+      "case_id": "Moana Bay Dental | Search - Implants",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:20",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:20",
+    "row": {
+      "activity": "Brief: Approved",
+      "at": "2026-01-23T23:38:00Z",
+      "case_id": "Tuatara Tool Hire | Search, Hire",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:21",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:21",
+    "row": {
+      "activity": "Creative: In review",
+      "at": "2026-01-24T00:12:00Z",
+      "case_id": "Kauri Ridge Bakery | Summer Loaves",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:22",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:22",
+    "row": {
+      "activity": "Creative: In progress",
+      "at": "2026-01-24T00:14:00Z",
+      "case_id": "Kauri Ridge Bakery | Search - Brand",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:23",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:23",
+    "row": {
+      "activity": "Creative: In progress",
+      "at": "2026-01-24T22:16:00Z",
+      "case_id": "Tuatara Tool Hire | Search, Hire",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:24",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:24",
+    "row": {
+      "activity": "Creative: In progress",
+      "at": "2026-01-24T23:11:00Z",
+      "case_id": "Tuatara Tool Hire | Trade Days",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:25",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:25",
+    "row": {
+      "activity": "Creative: In review",
+      "at": "2026-01-25T01:10:00Z",
+      "case_id": "Kauri Ridge Bakery | Search - Brand",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:26",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:26",
+    "row": {
+      "activity": "Creative: In review",
+      "at": "2026-01-25T21:58:00Z",
+      "case_id": "Moana Bay Dental | Search - Implants",
+      "resource": "Mere T."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:27",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:27",
+    "row": {
+      "activity": "Creative: Approved",
+      "at": "2026-01-25T23:10:00Z",
+      "case_id": "Moana Bay Dental | New Patients",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:28",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:28",
+    "row": {
+      "activity": "Creative: In review",
+      "at": "2026-01-25T23:35:00Z",
+      "case_id": "Pōhutukawa Lane Florist | Valentines",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:29",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:29",
+    "row": {
+      "activity": "Creative: Approved",
+      "at": "2026-01-26T02:37:00Z",
+      "case_id": "Kauri Ridge Bakery | Summer Loaves",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:3",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:3",
+    "row": {
+      "activity": "Brief: Received",
+      "at": "2026-01-19T19:41:00Z",
+      "case_id": "Moana Bay Dental | New Patients",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:30",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:30",
+    "row": {
+      "activity": "Creative: Approved",
+      "at": "2026-01-26T21:10:00Z",
+      "case_id": "Moana Bay Dental | Search - Implants",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:31",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:31",
+    "row": {
+      "activity": "Creative: Approved",
+      "at": "2026-01-26T23:27:00Z",
+      "case_id": "Pōhutukawa Lane Florist | Valentines",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:32",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:32",
+    "row": {
+      "activity": "Creative: In review",
+      "at": "2026-01-27T01:14:00Z",
+      "case_id": "Tuatara Tool Hire | Search, Hire",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:33",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:33",
+    "row": {
+      "activity": "Creative: In review",
+      "at": "2026-01-27T01:14:00Z",
+      "case_id": "Tuatara Tool Hire | Trade Days",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:34",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:34",
+    "row": {
+      "activity": "Launch: Done",
+      "at": "2026-01-27T01:59:00Z",
+      "case_id": "Moana Bay Dental | New Patients",
+      "resource": "Mere T."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:35",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:35",
+    "row": {
+      "activity": "Creative: Approved",
+      "at": "2026-01-27T02:31:00Z",
+      "case_id": "Kauri Ridge Bakery | Search - Brand",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:36",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:36",
+    "row": {
+      "activity": "Launch: Done",
+      "at": "2026-01-27T21:12:00Z",
+      "case_id": "Moana Bay Dental | Search - Implants",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:37",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:37",
+    "row": {
+      "activity": "Launch: Done",
+      "at": "2026-01-28T01:36:00Z",
+      "case_id": "Pōhutukawa Lane Florist | Valentines",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:38",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:38",
+    "row": {
+      "activity": "Launch: Done",
+      "at": "2026-01-28T01:37:00Z",
+      "case_id": "Kauri Ridge Bakery | Summer Loaves",
+      "resource": "Mere T."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:39",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:39",
+    "row": {
+      "activity": "Launch: Done",
+      "at": "2026-01-29T01:10:00Z",
+      "case_id": "Kauri Ridge Bakery | Search - Brand",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:4",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:4",
+    "row": {
+      "activity": "Brief: Received",
+      "at": "2026-01-19T20:17:00Z",
+      "case_id": "Kauri Ridge Bakery | Summer Loaves",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:40",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:40",
+    "row": {
+      "activity": "Creative: Approved",
+      "at": "2026-01-29T03:29:00Z",
+      "case_id": "Tuatara Tool Hire | Search, Hire",
+      "resource": "Sam R."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:41",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:41",
+    "row": {
+      "activity": "Creative: Approved",
+      "at": "2026-01-29T04:04:00Z",
+      "case_id": "Tuatara Tool Hire | Trade Days",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:42",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:42",
+    "row": {
+      "activity": "Launch: Done",
+      "at": "2026-01-30T04:44:00Z",
+      "case_id": "Tuatara Tool Hire | Trade Days",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:43",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:43",
+    "row": {
+      "activity": "Launch: Done",
+      "at": "2026-01-31T03:25:00Z",
+      "case_id": "Tuatara Tool Hire | Search, Hire",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:5",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:5",
+    "row": {
+      "activity": "Brief: Approved",
+      "at": "2026-01-20T19:26:00Z",
+      "case_id": "Kauri Ridge Bakery | Summer Loaves",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:6",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:6",
+    "row": {
+      "activity": "Brief: Received",
+      "at": "2026-01-20T20:26:00Z",
+      "case_id": "Pōhutukawa Lane Florist | Valentines",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:7",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:7",
+    "row": {
+      "activity": "Brief: Approved",
+      "at": "2026-01-20T22:05:00Z",
+      "case_id": "Moana Bay Dental | New Patients",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:8",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:8",
+    "row": {
+      "activity": "Brief: Approved",
+      "at": "2026-01-21T19:01:00Z",
+      "case_id": "Moana Bay Dental | Search - Implants",
+      "resource": "Jo K."
+    },
+    "table": "workflow_event"
+  },
+  {
+    "pointer": "task-activity.csv:9",
+    "recordId": "activity-log-csv:f1a69d11ca9a:task-activity.csv:9",
+    "row": {
+      "activity": "Brief: Received",
+      "at": "2026-01-21T19:40:00Z",
+      "case_id": "Tuatara Tool Hire | Trade Days",
+      "resource": "Ana W."
+    },
+    "table": "workflow_event"
+  }
+]

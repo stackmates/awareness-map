@@ -1,0 +1,22 @@
+[
+  {
+    "client_key": "kauri ridge bakery",
+    "name": "Kauri Ridge Bakery",
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:10"
+  },
+  {
+    "client_key": "moana bay dental",
+    "name": "Moana Bay Dental",
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:18"
+  },
+  {
+    "client_key": "pōhutukawa lane florist",
+    "name": "Pōhutukawa Lane Florist",
+    "source_record_id": "ledger-csv:c020f1caf050:ledger.csv:10"
+  },
+  {
+    "client_key": "tuatara tool hire",
+    "name": "Tuatara Tool Hire",
+    "source_record_id": "google-ads-csv:1118a69addb4:Campaign report.csv:32"
+  }
+]
